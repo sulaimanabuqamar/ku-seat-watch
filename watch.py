@@ -10,7 +10,7 @@ TOPIC = os.environ.get("NTFY_TOPIC", "ku-seats-fc01d7a4a2e4")
 
 # (course combo, section) pairs to watch
 WATCH = [
-    ("COSC310", "01"),  # Data Structures 01, Khonji, TR 12:00 - CRN 20261
+    ("COSC310", "02"),  # Data Structures 02, Khonji, TR 09:00 - CRN 20341
 ]
 
 
@@ -65,7 +65,7 @@ def main():
             if seats and seats > 0:
                 notify(f"SEAT OPEN: {combo}-{sec}",
                        f"{combo} section {sec} (CRN {crn}) has {seats} seat(s). "
-                       f"Register now: add {crn} + lab 20263.")
+                       f"Register now: add {crn} + lab 20339 (Tue) or 20263 (Mon).")
 
     if not any_data:
         print("No data returned - guest search may need login.")
